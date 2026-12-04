@@ -4,7 +4,7 @@ WORKDIR /app
 
 # Install dependencies first (cache layer)
 COPY package*.json ./
-RUN npm ci --omit=div
+RUN npm ci --omit=dev
 
 # Copy source code
 COPY . .
