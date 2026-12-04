@@ -304,8 +304,8 @@ The project integrates security into the CI/CD workflow:
 Clone the repository:
 
 ```bash
-git clone https://github.com/n00shy/jenkins-pipline-with-docker-compose.git
-cd jenkins-pipline-with-docker-compose
+git clone https://github.com/n00shy/FlowOps.git
+cd FlowOps
 ```
 
 Configure the required backend environment variables locally, then start the stack:
